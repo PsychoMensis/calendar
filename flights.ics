@@ -2,24 +2,24 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 01.12.2026 01:21
+DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 07.12.2026 22:35
 DTEND:20261202T201500Z
 DTSTART:20261130T053000Z
 SUMMARY:КТС - RRJ ( RT )\nRATA\, Сколково
-UID:37f411d8-ebf9-4a9e-a764-bd8ccafe6db1@37f4.org
+UID:9aaba1b7-df4b-44ee-a76f-8218e94224a7@9aab.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270101
-DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 01.12.2026 01:21
+DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 07.12.2026 22:35
 SUMMARY:Плановый отпуск\n
-UID:6cffbbf2-4d46-44bb-88dd-55344f1c1a5e@6cff.org
+UID:b3daa445-ec6b-4917-8e80-226c9efb0b5a@b3da.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:ВС: С9Н 89061\nЭкипаж: Овешков С.О. (77887) Рахманов Н.З. (130051)\n\nОбновлено: 01.12.2026 01:21
+DESCRIPTION:ВС: С9Н 89142\nЭкипаж: Овешков С.О. (77887) Рахманов Н.З. (130051)\n\nОбновлено: 07.12.2026 22:35
 DTEND:20261203T151500Z
 DTSTART:20261203T103000Z
 SUMMARY:ФВ6333/ФВ6334\nПУЛКОВО-1 / КАЛИНГРД / ПУЛКОВО-1
-UID:9746bd99-539b-4c59-ab2d-cfe8252e6dc9@9746.org
+UID:36e024fb-c6df-460a-9ae2-f9126177c89a@36e0.org
 END:VEVENT
 END:VCALENDAR
