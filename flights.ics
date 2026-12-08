@@ -2,24 +2,24 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 07.12.2026 22:35
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270101
+DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 08.12.2026 21:01
+SUMMARY:Плановый отпуск\n
+UID:5d69e0e8-1da5-4789-a7d9-3f2a8ff7d1cf@5d69.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 08.12.2026 21:01
 DTEND:20261202T201500Z
 DTSTART:20261130T053000Z
 SUMMARY:КТС - RRJ ( RT )\nRATA\, Сколково
-UID:9aaba1b7-df4b-44ee-a76f-8218e94224a7@9aab.org
+UID:58b32c97-ec98-4a4b-966d-0dadf94d76e6@58b3.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20270101
-DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 07.12.2026 22:35
-SUMMARY:Плановый отпуск\n
-UID:b3daa445-ec6b-4917-8e80-226c9efb0b5a@b3da.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:ВС: С9Н 89142\nЭкипаж: Овешков С.О. (77887) Рахманов Н.З. (130051)\n\nОбновлено: 07.12.2026 22:35
+DESCRIPTION:ВС: С9Н 89142\nЭкипаж: Овешков С.О. (77887) Рахманов Н.З. (130051)\n\nОбновлено: 08.12.2026 21:01
 DTEND:20261203T151500Z
 DTSTART:20261203T103000Z
 SUMMARY:ФВ6333/ФВ6334\nПУЛКОВО-1 / КАЛИНГРД / ПУЛКОВО-1
-UID:36e024fb-c6df-460a-9ae2-f9126177c89a@36e0.org
+UID:1ead0b97-7b25-4ef9-816f-d2e60e3d1284@1ead.org
 END:VEVENT
 END:VCALENDAR
