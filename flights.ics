@@ -4,22 +4,22 @@ PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270101
-DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 20.12.2026 22:38
+DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 26.12.2026 13:12
 SUMMARY:Плановый отпуск\n
-UID:90568db6-b153-4b9f-957a-e4501ea5372f@9056.org
+UID:c2d8b3ff-01b5-4b2d-8e86-af25e7d0ed36@c2d8.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:ВС: С9Н 89142\nЭкипаж: Овешков С.О. (77887) Рахманов Н.З. (130051)\n\nОбновлено: 20.12.2026 22:38
+DESCRIPTION:ВС: С9Н 89142\nЭкипаж: Овешков С.О. (77887) Рахманов Н.З. (130051)\n\nОбновлено: 26.12.2026 13:12
 DTEND:20261203T151500Z
 DTSTART:20261203T103000Z
 SUMMARY:ФВ6333/ФВ6334\nПУЛКОВО-1 / КАЛИНГРД / ПУЛКОВО-1
-UID:005cda13-4af5-4fa4-92ed-dea0c34dc610@005c.org
+UID:5b9438e5-7c48-4bdf-87ea-a58c72bbe94e@5b94.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 20.12.2026 22:38
+DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 26.12.2026 13:12
 DTEND:20261202T201500Z
 DTSTART:20261130T053000Z
 SUMMARY:КТС - RRJ ( RT )\nRATA\, Сколково
-UID:0a4365a9-8aee-4580-83d4-aa170e2a6ccc@0a43.org
+UID:51e105ef-7a77-4535-b711-dceb23d32d42@51e1.org
 END:VEVENT
 END:VCALENDAR
