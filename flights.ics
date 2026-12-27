@@ -2,24 +2,24 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20270101
-DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 26.12.2026 13:12
-SUMMARY:Плановый отпуск\n
-UID:c2d8b3ff-01b5-4b2d-8e86-af25e7d0ed36@c2d8.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:ВС: С9Н 89142\nЭкипаж: Овешков С.О. (77887) Рахманов Н.З. (130051)\n\nОбновлено: 26.12.2026 13:12
+DESCRIPTION:ВС: С9Н 89142\nЭкипаж: Овешков С.О. (77887) Рахманов Н.З. (130051)\n\nОбновлено: 27.12.2026 15:20
 DTEND:20261203T151500Z
 DTSTART:20261203T103000Z
 SUMMARY:ФВ6333/ФВ6334\nПУЛКОВО-1 / КАЛИНГРД / ПУЛКОВО-1
-UID:5b9438e5-7c48-4bdf-87ea-a58c72bbe94e@5b94.org
+UID:d2523fe1-4fbf-4c3d-8da9-e7293f234d6f@d252.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 26.12.2026 13:12
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270101
+DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 27.12.2026 15:20
+SUMMARY:Плановый отпуск\n
+UID:39ce3c33-8a25-40ab-bac3-2c7008162665@39ce.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 27.12.2026 15:20
 DTEND:20261202T201500Z
 DTSTART:20261130T053000Z
 SUMMARY:КТС - RRJ ( RT )\nRATA\, Сколково
-UID:51e105ef-7a77-4535-b711-dceb23d32d42@51e1.org
+UID:a20a7e5f-9a0a-4811-ba0b-74efb91c0d38@a20a.org
 END:VEVENT
 END:VCALENDAR
