@@ -2,24 +2,72 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 28.12.2026 21:01
-DTEND:20261202T201500Z
-DTSTART:20261130T053000Z
-SUMMARY:КТС - RRJ ( RT )\nRATA\, Сколково
-UID:34b31cfc-b6a8-4b68-b1b1-4c004f545921@34b3.org
+DESCRIPTION:ВС: С9Н 89057\nЭкипаж: Рахманов Н.З. (130051) Фомин Д.А. (125069)\n\nОбновлено: 01.01.2027 03:09
+DTEND:20270101T123500Z
+DTSTART:20270101T080000Z
+SUMMARY:ФВ6445/ФВ6446\nПУЛКОВО-1 / АПАТИТЫ / ПУЛКОВО-1
+UID:296fa8f7-7670-4834-bdec-03742c2818c2@296f.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:ВС: С9Н 89142\nЭкипаж: Овешков С.О. (77887) Рахманов Н.З. (130051)\n\nОбновлено: 28.12.2026 21:01
-DTEND:20261203T151500Z
-DTSTART:20261203T103000Z
-SUMMARY:ФВ6333/ФВ6334\nПУЛКОВО-1 / КАЛИНГРД / ПУЛКОВО-1
-UID:037de0ab-d476-4f32-8dec-27a7027c6c7f@037d.org
+DESCRIPTION:ВС: С9Н 89177\nЭкипаж: Рахманов Н.З. (130051) Чупров Н.А. (127066)\n\nОбновлено: 01.01.2027 03:09
+DTEND:20270104T140500Z
+DTSTART:20270104T091500Z
+SUMMARY:ФВ6341/ФВ6342\nПУЛКОВО-1 / МУРМАНСК / ПУЛКОВО-1
+UID:ca1511ba-7005-4e51-be95-2dd4f32b1353@ca15.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20270101
-DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 28.12.2026 21:01
+DESCRIPTION:ВС: СУ95\nЭкипаж: Рахманов Н.З. (130051)\n\nОбновлено: 01.01.2027 03:09
+DTEND:20270123T110500Z
+DTSTART:20270123T070000Z
+SUMMARY:ФВ6007/ФВ6008\nПУЛКОВО-1 / ВНУКОВО-A / ПУЛКОВО-1
+UID:680e3206-38a3-4ce4-95c2-e7deafcb83a3@680e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:ВС: СУ95\nЭкипаж: Бандурин А.В. (67886) Рахманов Н.З. (130051)\n\nОбновлено: 01.01.2027 03:09
+DTEND:20270129T214000Z
+DTSTART:20270129T170000Z
+SUMMARY:ФВ6183/ФВ6184\nПУЛКОВО-1 / ВНУКОВО-A / ПУЛКОВО-1
+UID:05dda9c7-0346-45a3-a10f-594ebea49bd9@05dd.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270128
+DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 01.01.2027 03:09
+SUMMARY:ВПл (выходной)\n-
+UID:5d898863-45b9-4915-b009-3b76aaef4673@5d89.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:ВС: С9Н / СУ95\nЭкипаж: Шевченко Д.В. (115646)  \rРахманов Н.З. (130051)\n\nОбновлено: 01.01.2027 03:09
+DTEND:20270124T170000Z
+DTSTART:20270124T050000Z
+SUMMARY:LED дневной резерв RRJ\nПЛК
+UID:bb84331d-136a-4f1a-bfaa-fb5d24648b94@bb84.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:ВС: С9Н 89178\nЭкипаж: Рахманов Н.З. (130051) Чапов В.Н. (34096)\n\nОбновлено: 01.01.2027 03:09
+DTEND:20270106T140000Z
+DTSTART:20270106T091000Z
+SUMMARY:ФВ6319/ФВ6320\nПУЛКОВО-1 / КАЛИНГРД / ПУЛКОВО-1
+UID:a58bc59e-df2b-4751-84fd-fab6b20727e1@a58b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270123
+DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 01.01.2027 03:09
 SUMMARY:Плановый отпуск\n
-UID:9cd3a364-60cb-442e-92e0-2b9029b49f5f@9cd3.org
+UID:a5e62604-99f3-4747-8856-b63605883ca8@a5e6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:ВС: С9Н 89178\nЭкипаж: Рахманов Н.З. (130051) Тимофеев В.В. (123762)\n\nОбновлено: 01.01.2027 03:09
+DTEND:20270107T121500Z
+DTSTART:20270107T075500Z
+SUMMARY:ФВ6305/ФВ6306\nПУЛКОВО-1 / АРХАНГСК / ПУЛКОВО-1
+UID:caf5a748-ac5e-4c93-8575-8835dcd2c3fc@caf5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:ВС: С9Н\nЭкипаж: Бадёнов В.В. (70706) Рахманов Н.З. (130051)\n\nОбновлено: 01.01.2027 03:09
+DTEND:20270126T093500Z
+DTSTART:20270126T044500Z
+SUMMARY:ФВ6323/ФВ6324\nПУЛКОВО-1 / КАЛИНГРД / ПУЛКОВО-1
+UID:2cd68e4d-19c7-49a6-89ac-b83fc98d06d4@2cd6.org
 END:VEVENT
 END:VCALENDAR
