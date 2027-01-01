@@ -2,72 +2,72 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:ВС: С9Н 89057\nЭкипаж: Рахманов Н.З. (130051) Фомин Д.А. (125069)\n\nОбновлено: 01.01.2027 03:09
-DTEND:20270101T123500Z
-DTSTART:20270101T080000Z
-SUMMARY:ФВ6445/ФВ6446\nПУЛКОВО-1 / АПАТИТЫ / ПУЛКОВО-1
-UID:296fa8f7-7670-4834-bdec-03742c2818c2@296f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:ВС: С9Н 89177\nЭкипаж: Рахманов Н.З. (130051) Чупров Н.А. (127066)\n\nОбновлено: 01.01.2027 03:09
-DTEND:20270104T140500Z
-DTSTART:20270104T091500Z
-SUMMARY:ФВ6341/ФВ6342\nПУЛКОВО-1 / МУРМАНСК / ПУЛКОВО-1
-UID:ca1511ba-7005-4e51-be95-2dd4f32b1353@ca15.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:ВС: СУ95\nЭкипаж: Рахманов Н.З. (130051)\n\nОбновлено: 01.01.2027 03:09
+DESCRIPTION:ВС: СУ95\nЭкипаж: Рахманов Н.З. (130051)\n\nОбновлено: 01.01.2027 03:11
 DTEND:20270123T110500Z
 DTSTART:20270123T070000Z
 SUMMARY:ФВ6007/ФВ6008\nПУЛКОВО-1 / ВНУКОВО-A / ПУЛКОВО-1
-UID:680e3206-38a3-4ce4-95c2-e7deafcb83a3@680e.org
+UID:f536b52e-0582-484a-aaf6-e85bf29a5b24@f536.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:ВС: СУ95\nЭкипаж: Бандурин А.В. (67886) Рахманов Н.З. (130051)\n\nОбновлено: 01.01.2027 03:09
+DESCRIPTION:ВС: С9Н 89178\nЭкипаж: Рахманов Н.З. (130051) Тимофеев В.В. (123762)\n\nОбновлено: 01.01.2027 03:11
+DTEND:20270107T121500Z
+DTSTART:20270107T075500Z
+SUMMARY:ФВ6305/ФВ6306\nПУЛКОВО-1 / АРХАНГСК / ПУЛКОВО-1
+UID:d75d50d5-0ebe-4c5d-88f7-4a026d8ac1b5@d75d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:ВС: С9Н\nЭкипаж: Бадёнов В.В. (70706) Рахманов Н.З. (130051)\n\nОбновлено: 01.01.2027 03:11
+DTEND:20270126T093500Z
+DTSTART:20270126T044500Z
+SUMMARY:ФВ6323/ФВ6324\nПУЛКОВО-1 / КАЛИНГРД / ПУЛКОВО-1
+UID:62d58bc9-3f43-4163-9d4a-b765d4ebebda@62d5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:ВС: СУ95\nЭкипаж: Бандурин А.В. (67886) Рахманов Н.З. (130051)\n\nОбновлено: 01.01.2027 03:11
 DTEND:20270129T214000Z
 DTSTART:20270129T170000Z
 SUMMARY:ФВ6183/ФВ6184\nПУЛКОВО-1 / ВНУКОВО-A / ПУЛКОВО-1
-UID:05dda9c7-0346-45a3-a10f-594ebea49bd9@05dd.org
+UID:695685e6-892d-45f8-b2fb-81e716efa658@6956.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270128
-DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 01.01.2027 03:09
-SUMMARY:ВПл (выходной)\n-
-UID:5d898863-45b9-4915-b009-3b76aaef4673@5d89.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:ВС: С9Н / СУ95\nЭкипаж: Шевченко Д.В. (115646)  \rРахманов Н.З. (130051)\n\nОбновлено: 01.01.2027 03:09
+DESCRIPTION:ВС: С9Н / СУ95\nЭкипаж: Шевченко Д.В. (115646)  \rРахманов Н.З. (130051)\n\nОбновлено: 01.01.2027 03:11
 DTEND:20270124T170000Z
 DTSTART:20270124T050000Z
 SUMMARY:LED дневной резерв RRJ\nПЛК
-UID:bb84331d-136a-4f1a-bfaa-fb5d24648b94@bb84.org
+UID:c6f54282-63a0-413a-b013-73af47e06b50@c6f5.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:ВС: С9Н 89178\nЭкипаж: Рахманов Н.З. (130051) Чапов В.Н. (34096)\n\nОбновлено: 01.01.2027 03:09
-DTEND:20270106T140000Z
-DTSTART:20270106T091000Z
-SUMMARY:ФВ6319/ФВ6320\nПУЛКОВО-1 / КАЛИНГРД / ПУЛКОВО-1
-UID:a58bc59e-df2b-4751-84fd-fab6b20727e1@a58b.org
+DESCRIPTION:ВС: С9Н 89177\nЭкипаж: Рахманов Н.З. (130051) Чупров Н.А. (127066)\n\nОбновлено: 01.01.2027 03:11
+DTEND:20270104T140500Z
+DTSTART:20270104T091500Z
+SUMMARY:ФВ6341/ФВ6342\nПУЛКОВО-1 / МУРМАНСК / ПУЛКОВО-1
+UID:5518b9b9-dc5f-4752-a793-76c2b1837458@5518.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270123
-DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 01.01.2027 03:09
+DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 01.01.2027 03:11
 SUMMARY:Плановый отпуск\n
-UID:a5e62604-99f3-4747-8856-b63605883ca8@a5e6.org
+UID:13e78bf6-c7f8-4383-8df9-61e1e5c3d39b@13e7.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:ВС: С9Н 89178\nЭкипаж: Рахманов Н.З. (130051) Тимофеев В.В. (123762)\n\nОбновлено: 01.01.2027 03:09
-DTEND:20270107T121500Z
-DTSTART:20270107T075500Z
-SUMMARY:ФВ6305/ФВ6306\nПУЛКОВО-1 / АРХАНГСК / ПУЛКОВО-1
-UID:caf5a748-ac5e-4c93-8575-8835dcd2c3fc@caf5.org
+DESCRIPTION:ВС: С9Н 89057\nЭкипаж: Рахманов Н.З. (130051) Фомин Д.А. (125069)\n\nОбновлено: 01.01.2027 03:11
+DTEND:20270101T123500Z
+DTSTART:20270101T080000Z
+SUMMARY:ФВ6445/ФВ6446\nПУЛКОВО-1 / АПАТИТЫ / ПУЛКОВО-1
+UID:1edbee5a-3f40-4a2c-8d15-6362dc1341f8@1edb.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:ВС: С9Н\nЭкипаж: Бадёнов В.В. (70706) Рахманов Н.З. (130051)\n\nОбновлено: 01.01.2027 03:09
-DTEND:20270126T093500Z
-DTSTART:20270126T044500Z
-SUMMARY:ФВ6323/ФВ6324\nПУЛКОВО-1 / КАЛИНГРД / ПУЛКОВО-1
-UID:2cd68e4d-19c7-49a6-89ac-b83fc98d06d4@2cd6.org
+DESCRIPTION:ВС: С9Н 89178\nЭкипаж: Рахманов Н.З. (130051) Чапов В.Н. (34096)\n\nОбновлено: 01.01.2027 03:11
+DTEND:20270106T140000Z
+DTSTART:20270106T091000Z
+SUMMARY:ФВ6319/ФВ6320\nПУЛКОВО-1 / КАЛИНГРД / ПУЛКОВО-1
+UID:a8ed3aba-4178-4b37-a207-dceefb78f18a@a8ed.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270128
+DESCRIPTION:ВС: \nЭкипаж: \n\nОбновлено: 01.01.2027 03:11
+SUMMARY:ВПл (выходной)\n-
+UID:d8f41bf1-3810-42b8-88b9-6c40115172af@d8f4.org
 END:VEVENT
 END:VCALENDAR
